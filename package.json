@@ -1,9 +1,12 @@
 {
-  "name": "mcp-manager",
+  "name": "@iflow-mcp/mediapublishing-mcp-manager",
   "version": "1.0.0",
   "description": "A web-based GUI tool for managing Model Context Protocol (MCP) servers in Claude and Cursor",
   "type": "module",
   "main": "server.js",
+  "bin": {
+    "iflow-mcp_mediapublishing-mcp-manager": "mcp-server.js"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js",
@@ -22,8 +25,9 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5"
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
